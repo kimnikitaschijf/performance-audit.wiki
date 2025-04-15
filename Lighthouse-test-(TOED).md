@@ -2,7 +2,7 @@
 
 **Mobile lighthouse**
 
-## Lighthouse Diagnostics – Samenvatting
+# Lighthouse Diagnostics – Samenvatting
 
 1. **Langzaam grootste element (Largest Contentful Paint)**  
 Het grootste zichtbare element (de afbeelding bovenaan) op de pagina laadt traag.
